@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output and caches
+dist/
+.vite/
+.npm-cache/
+*.tsbuildinfo
+coverage/
+
+# Test and QA artifacts
+qa/
+playwright-report/
+test-results/
+blob-report/
+AGENTS.md
+design-qa.md
+
+# Local environment files
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
