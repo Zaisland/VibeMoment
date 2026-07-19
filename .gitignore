@@ -18,7 +18,6 @@ design-qa.md
 
 # Local design sources and exported mockups kept outside the public repository
 /design/
-/vibemoment-*.png
 
 # Local environment files
 .env
