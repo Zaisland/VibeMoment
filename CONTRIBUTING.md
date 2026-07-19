@@ -21,12 +21,13 @@ By participating, you agree to follow the
 Prerequisites:
 
 - Node.js 22 (`.nvmrc`)
-- npm
+- pnpm 10
 
 ```bash
 nvm use
-npm ci
-npm run dev
+corepack enable
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
 No environment variables are required for the preview. `VITE_GITHUB_URL` is
@@ -52,14 +53,14 @@ internal scrolling when necessary.
 Run the checks available in the project before opening a pull request:
 
 ```bash
-npm run check
-npx playwright install chromium
-npm run test:e2e
+pnpm check
+pnpm exec playwright install chromium
+pnpm test:e2e
 ```
 
 When the Playwright browser download is unavailable and Google Chrome is
 already installed, use
-`PLAYWRIGHT_USE_INSTALLED_CHROME=1 npm run test:e2e`.
+`PLAYWRIGHT_USE_INSTALLED_CHROME=1 pnpm test:e2e`.
 
 Also manually verify:
 

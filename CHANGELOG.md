@@ -8,6 +8,10 @@ preview releases.
 
 ## [Unreleased]
 
+### Changed
+
+- Standardized local development and continuous integration on pnpm 10
+
 ### Added
 
 - Product Home page explaining the Life photo + Persona workflow

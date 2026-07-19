@@ -41,14 +41,15 @@ not expose private model reasoning or chain-of-thought.
 ### Prerequisites
 
 - Node.js 22
-- npm
+- pnpm 10
 
 The recommended Node version is recorded in `.nvmrc`.
 
 ```bash
 nvm use
-npm ci
-npm run dev
+corepack enable
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
 Open the local address printed by Vite, normally
@@ -61,15 +62,15 @@ for details and for the policy that future provider integrations must follow.
 ## Available scripts
 
 ```bash
-npm run dev        # Start the Vite development server
-npm run lint       # Lint source and test files with Biome
-npm run format:check # Check formatting with Prettier
-npm run typecheck  # Run TypeScript checks without emitting files
-npm run test       # Run component and unit tests with Vitest
-npm run test:e2e   # Run browser tests with Playwright
-npm run build      # Create a production build in dist/
-npm run preview    # Preview the production build locally
-npm run check      # Run the main lint, format, type, test, and build gates
+pnpm dev          # Start the Vite development server
+pnpm lint         # Lint source and test files with Biome
+pnpm format:check # Check formatting with Prettier
+pnpm typecheck    # Run TypeScript checks without emitting files
+pnpm test         # Run component and unit tests with Vitest
+pnpm test:e2e     # Run browser tests with Playwright
+pnpm build        # Create a production build in dist/
+pnpm preview      # Preview the production build locally
+pnpm check        # Run the main lint, format, type, test, and build gates
 ```
 
 ## Application routes
@@ -115,15 +116,15 @@ server-side adapter and keep credentials outside the browser bundle.
 ## Build and deploy
 
 ```bash
-npm ci
-npm run check
-npx playwright install chromium
-npm run test:e2e
+pnpm install --frozen-lockfile
+pnpm check
+pnpm exec playwright install chromium
+pnpm test:e2e
 ```
 
 If Chromium cannot be downloaded but Google Chrome is already installed,
 run the browser suite with
-`PLAYWRIGHT_USE_INSTALLED_CHROME=1 npm run test:e2e`.
+`PLAYWRIGHT_USE_INSTALLED_CHROME=1 pnpm test:e2e`.
 
 Deploy the generated `dist/` directory to a static host and configure the SPA
 fallback described above. `dist/` is a build artifact and is intentionally

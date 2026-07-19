@@ -4,4 +4,4 @@ qa
 playwright-report
 test-results
 public/assets
-package-lock.json
+pnpm-lock.yaml

@@ -1,7 +1,7 @@
 # Third-party notices
 
-VibeMoment uses third-party packages distributed through npm. The exact
-versions resolved for this release are recorded in `package-lock.json`.
+VibeMoment uses third-party packages distributed through the npm registry. The
+exact versions resolved for this release are recorded in `pnpm-lock.yaml`.
 
 This notice highlights direct dependencies and bundled font software. It is
 not a substitute for a complete transitive dependency license audit. Before a

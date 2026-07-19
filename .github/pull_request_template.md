@@ -4,10 +4,10 @@
 
 ## Verification
 
-- [ ] `npm run typecheck`
-- [ ] `npm test`
-- [ ] `npm run build`
-- [ ] `npm run test:e2e` (for user-facing flow changes)
+- [ ] `pnpm typecheck`
+- [ ] `pnpm test`
+- [ ] `pnpm build`
+- [ ] `pnpm test:e2e` (for user-facing flow changes)
 
 ## UI changes
 
