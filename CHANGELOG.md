@@ -25,6 +25,7 @@ preview releases.
 
 ### Security
 
+- Added pull-request dependency review and recurring full-lockfile OSV scans
 - Documented that client-side provider credentials are unsupported
 - Documented image provenance and redistribution verification requirements
 - Replaced unknown-provenance demo media with documented project-generated
