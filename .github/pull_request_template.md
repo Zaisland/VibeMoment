@@ -4,9 +4,7 @@
 
 ## Verification
 
-- [ ] `pnpm typecheck`
-- [ ] `pnpm test`
-- [ ] `pnpm build`
+- [ ] `pnpm check`
 - [ ] `pnpm test:e2e` (for user-facing flow changes)
 
 ## UI changes

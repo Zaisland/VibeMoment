@@ -14,10 +14,11 @@ the latest `0.1.x` preview release and the default development branch.
 
 Please do not publish exploitable details in a public issue.
 
-Use the repository host's private vulnerability-reporting feature or private
-security advisory to contact the maintainers. If no private reporting feature
-is available, open a minimal public issue asking a maintainer to establish a
-private channel; do not include the vulnerability details in that issue.
+Use GitHub's
+[private vulnerability-reporting form](https://github.com/Zaisland/VibeMoment/security/advisories/new)
+to contact the maintainers. If the private form is unavailable, open a minimal
+public issue asking a maintainer to establish a private channel; do not include
+the vulnerability details in that issue.
 
 Include:
 

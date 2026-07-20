@@ -2,6 +2,9 @@
 
 > **Release status:** `v0.1.0-preview` — frontend-only interactive prototype.
 
+[Repository](https://github.com/Zaisland/VibeMoment) ·
+[Issues](https://github.com/Zaisland/VibeMoment/issues)
+
 VibeMoment explores a simple idea: combine a **Life photo** with a
 **Persona** to create a new shared moment. The current release focuses on the
 product flow, responsive UI, accessibility, and reusable generation-detail
@@ -26,6 +29,25 @@ patterns.
 
 Generation Details deliberately presents user-facing artifacts only. It does
 not expose private model reasoning or chain-of-thought.
+
+### Supported preview combinations
+
+This frontend preview does not synthesize images at runtime. The Generate
+action is available only when a bundled result exists for the selected Persona
+and output size:
+
+| Persona          | Landscape 4:3 | Portrait 3:4 | Square 1:1 |
+| ---------------- | ------------- | ------------ | ---------- |
+| Fox              | Supported     | —            | Supported  |
+| Cloud            | —             | Supported    | —          |
+| Robot            | —             | —            | Supported  |
+| Dragon           | —             | —            | —          |
+| Duck             | —             | —            | —          |
+| Uploaded Persona | —             | —            | —          |
+
+Dragon, Duck, and uploaded Personas can be selected to demonstrate the editor
+interaction, but they do not have bundled generated results. Unsupported
+combinations keep the Generate action disabled.
 
 ## Technology
 
@@ -55,9 +77,10 @@ pnpm dev
 Open the local address printed by Vite, normally
 `http://localhost:5173`.
 
-No environment variables are required for this preview. An optional
-`VITE_GITHUB_URL` can enable the header's repository link. See `.env.example`
-for details and for the policy that future provider integrations must follow.
+No environment variables are required for this preview. The header links to
+the canonical repository by default; forks can override it with
+`VITE_GITHUB_URL`. See `.env.example` for details and for the policy that
+future provider integrations must follow.
 
 ## Available scripts
 
@@ -66,7 +89,7 @@ pnpm dev          # Start the Vite development server
 pnpm lint         # Lint source and test files with Biome
 pnpm format:check # Check formatting with Prettier
 pnpm typecheck    # Run TypeScript checks without emitting files
-pnpm test         # Run component and unit tests with Vitest
+pnpm test         # Run unit tests with Vitest
 pnpm test:e2e     # Run browser tests with Playwright
 pnpm build        # Create a production build in dist/
 pnpm preview      # Preview the production build locally
@@ -118,9 +141,13 @@ server-side adapter and keep credentials outside the browser bundle.
 ```bash
 pnpm install --frozen-lockfile
 pnpm check
-pnpm exec playwright install chromium
+pnpm exec playwright install --with-deps chromium
 pnpm test:e2e
 ```
+
+On macOS and Windows, `pnpm exec playwright install chromium` is usually
+sufficient. The `--with-deps` form also installs required system packages on
+supported Linux environments.
 
 If Chromium cannot be downloaded but Google Chrome is already installed,
 run the browser suite with

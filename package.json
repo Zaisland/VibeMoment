@@ -4,9 +4,17 @@
   "description": "A frontend-only interactive prototype for creating a shared moment from a life photo and a Persona.",
   "private": true,
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zaisland/VibeMoment.git"
+  },
+  "homepage": "https://github.com/Zaisland/VibeMoment#readme",
+  "bugs": {
+    "url": "https://github.com/Zaisland/VibeMoment/issues"
+  },
   "type": "module",
   "engines": {
-    "node": ">=20.19.0",
+    "node": ">=22.0.0",
     "pnpm": ">=10.0.0"
   },
   "packageManager": "pnpm@10.4.1",

@@ -19,7 +19,9 @@ export function Header({
   onOpenWorkflow,
   onOpenModels,
 }: HeaderProps) {
-  const githubUrl = import.meta.env.VITE_GITHUB_URL?.trim();
+  const githubUrl =
+    import.meta.env.VITE_GITHUB_URL?.trim() ||
+    "https://github.com/Zaisland/VibeMoment";
 
   return (
     <header className="app-header">
@@ -55,17 +57,10 @@ export function Header({
           <span>Settings</span>
         </button>
         <a
-          className={githubUrl ? undefined : "is-disabled"}
-          href={githubUrl || undefined}
-          target={githubUrl ? "_blank" : undefined}
-          rel={githubUrl ? "noreferrer" : undefined}
-          aria-label={
-            githubUrl
-              ? "Open VibeMoment on GitHub"
-              : "GitHub repository link is not configured"
-          }
-          aria-disabled={githubUrl ? undefined : true}
-          title={githubUrl ? undefined : "GitHub link not configured"}
+          href={githubUrl}
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Open VibeMoment on GitHub"
         >
           <IconBrandGithub size={27} stroke={1.8} />
           <span>GitHub</span>

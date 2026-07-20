@@ -11,6 +11,9 @@ preview releases.
 ### Changed
 
 - Standardized local development and continuous integration on pnpm 10
+- Linked the canonical public repository throughout the project
+- Clarified which bundled Persona and output-size combinations are available
+  in the frontend-only preview
 
 ### Added
 

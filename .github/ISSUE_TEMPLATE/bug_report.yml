@@ -39,6 +39,7 @@ body:
         - Firefox
         - Safari
         - Edge
+        - Not browser-specific
         - Other
     validations:
       required: true

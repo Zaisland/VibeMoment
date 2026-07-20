@@ -30,8 +30,9 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-No environment variables are required for the preview. `VITE_GITHUB_URL` is
-an optional public URL used only to enable the header's repository link.
+No environment variables are required for the preview. The header uses the
+canonical repository URL by default; forks can override it with
+`VITE_GITHUB_URL`.
 
 ## Making changes
 
@@ -54,9 +55,13 @@ Run the checks available in the project before opening a pull request:
 
 ```bash
 pnpm check
-pnpm exec playwright install chromium
+pnpm exec playwright install --with-deps chromium
 pnpm test:e2e
 ```
+
+On macOS and Windows, `pnpm exec playwright install chromium` is usually
+sufficient. The `--with-deps` form also installs required system packages on
+supported Linux environments.
 
 When the Playwright browser download is unavailable and Google Chrome is
 already installed, use

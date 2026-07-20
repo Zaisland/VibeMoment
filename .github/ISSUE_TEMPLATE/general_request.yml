@@ -1,0 +1,43 @@
+name: General request
+description: Ask about documentation, setup, CI, assets, or project maintenance.
+title: "[Request]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for project questions that are not reproducible bugs or feature proposals.
+        For security vulnerabilities, use the private reporting link instead. For a sensitive
+        conduct concern, request private maintainer contact without publishing incident details.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Documentation
+        - Development setup
+        - CI or build
+        - Assets or licensing
+        - Request private maintainer contact
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: request
+    attributes:
+      label: Request
+      description: Explain what you need. Do not include secrets, private images, or sensitive incident details.
+      placeholder: A clear, concise description of the question or request.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched the existing issues and project documentation.
+          required: true
+        - label: This request contains no secrets, private images, or sensitive incident details.
+          required: true

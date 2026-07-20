@@ -19,6 +19,9 @@ test.describe("primary product flow", () => {
       page.getByText("Persona", { exact: true }).first(),
     ).toBeVisible();
     await expect(page.getByText("New moment", { exact: true })).toBeVisible();
+    await expect(
+      page.getByRole("link", { name: "Open VibeMoment on GitHub" }),
+    ).toHaveAttribute("href", "https://github.com/Zaisland/VibeMoment");
 
     await page.getByRole("button", { name: "Browse examples" }).click();
     await expect(page).toHaveURL(/\/examples$/);
